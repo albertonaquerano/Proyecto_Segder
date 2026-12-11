@@ -1,7 +1,9 @@
 # Byte-compiled / optimized / DLL files
 __pycache__/
-*.py[codz]
-*$py.class
+*.pyc
+claves.enc
+descargado_*.mp4
+manifiesto_*.json
 
 # C extensions
 *.so

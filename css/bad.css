@@ -1,0 +1,343 @@
+/* VARIABLES ROOT O CENTRALIZADAS */
+
+:root {
+    --azul: #3498db;
+    --oscuro: #2c3e50;
+    --gris: #bdc3c7;
+    --blanco: #ffffff;
+    --radio: 12px;
+    --sombra: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+/* CONFIG: GLOBAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto Slab", serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+/* HEADER (sin menú desplegable) */
+
+header {
+    height: 120px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: var(--azul);
+    color: var(--blanco);
+    padding: 2rem 6rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#poncho {
+    width: 150px;
+    height: 150px;
+}
+
+#tituloppal {
+    letter-spacing: 1px;
+    font-family: 'DtmfRegular', sans-serif;
+    font-size: 3rem;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+#logo-titulo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-left: -4rem;
+}
+
+#tituloppal:hover {
+    transform: scale(1.1);
+}
+
+/* QUIÉN ES BAD BUNNY */
+
+#quien_es,
+#pequeno {
+    display: flex;
+    padding: 1em;
+    gap: 2em;
+}
+
+#cont_imagen {
+    position: relative;
+    padding: 2em;
+}
+
+#cont_imagen img {
+    display: block;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+    box-shadow:
+        10px 12px 20px rgba(0, 0, 0, 0.25),
+        20px 24px 40px rgba(0, 0, 0, 0.15);
+}
+
+#cont_imagen img:hover {
+    transform: scale(1.025);
+}
+
+section#quien_es section {
+    padding: 2em;
+}
+
+.descripcion-seccion {
+    font-size: 1.05em;
+    background-color: #2c91d9;
+    color: white;
+    text-align: center;
+    line-height: 1.6;
+    padding: 1.2em 1.5em;
+    margin: 1em auto 1.5em auto;
+    max-width: 1200px;
+    border: 1px solid #222;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+section h1 {
+    font-size: 4.5em;
+    font-family: 'DtmfRegular';
+    padding: 0.2em;
+    letter-spacing: 0.1em;
+    margin-bottom: 0.3em;
+    position: relative;
+    display: inline-block;
+
+    max-width: 8em;
+    background-color: var(--azul);
+    color: var(--blanco);
+    cursor: pointer;
+}
+
+section h1:hover {
+    color: black;
+}
+
+#introduccion {
+    padding-right: 1em;
+    font-size: 1.1em;
+}
+
+/* PÁRRAFO DE PEQUEÑO */
+
+#pequeno {
+    flex-direction: row-reverse;
+    align-items: flex-start;
+    background-color: var(--azul);
+    color: var(--blanco);
+}
+
+#pequeno-img {
+    position: relative;
+    padding: 2em;
+}
+
+#pequeno-img img:hover {
+    transform: scale(1.025);
+}
+
+#pequeno-img img {
+    display: block;
+    border-radius: 6px;
+    transition: transform 0.3s ease;
+    box-shadow: 6px 8px 14px rgb(50, 50, 50);
+}
+
+#pequeno section {
+    padding: 2em;
+    font-size: 1.1em;
+}
+
+#cuadro {
+    position: relative;
+    padding: 2em;
+}
+
+#cuadro img {
+    height: 330px;
+    width: 330px;
+    display: block;
+    border-radius: 6px;
+    transition: transform 0.3s ease;
+    box-shadow: 6px 8px 14px rgb(50, 50, 50);
+}
+
+#cuadro img:hover {
+    transform: scale(1.025);
+}
+
+p span {
+    font-family: 'DtmfRegular';
+}
+
+/* CABECERAS DE SECCIÓN (mismo estilo que la discografía) */
+
+.cabecera-seccion {
+    display: flex;
+    justify-content: center;
+    margin: 3em 2em 1em 2em;
+}
+
+.cabecera-seccion h2 {
+    font-size: 3em;
+    font-family: 'DtmfRegular';
+    padding: 0.2em;
+    letter-spacing: 0.1em;
+    background-color: var(--azul);
+    color: var(--blanco);
+}
+
+/* PANEL (mismo aspecto que el fieldset del formulario) */
+
+.panel {
+    margin: 1em 3em 3em 3em;
+    padding: 2em;
+    background-color: var(--azul);
+    color: var(--blanco);
+    border: 2px solid var(--oscuro);
+    border-radius: var(--radio);
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.4);
+}
+
+/* BOTONES */
+
+button {
+    font-family: 'DtmfRegular';
+    letter-spacing: 1px;
+    padding: 1em;
+    border-radius: 20px;
+    padding-left: 2em;
+    padding-right: 2em;
+    transition: transform 0.1s ease;
+    cursor: pointer;
+}
+
+button:hover {
+    transform: scale(1.1);
+    background-color: rgb(101, 242, 82);
+}
+
+/* CARRUSEL DE VÍDEOS */
+
+#carrusel {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+}
+
+#carrusel video {
+    flex: 1;
+    min-width: 0;
+    max-height: 70vh;
+    background: black;
+    border-radius: 8px;
+    box-shadow: 6px 8px 14px rgb(50, 50, 50);
+}
+
+.flecha {
+    flex-shrink: 0;
+    width: 3.2rem;
+    height: 3.2rem;
+    padding: 0;
+    border-radius: 50%;
+    font-size: 1.4rem;
+    line-height: 1;
+}
+
+#infoVideo {
+    margin-top: 1em;
+    text-align: center;
+    font-family: 'DtmfRegular';
+    letter-spacing: 1px;
+    font-size: 1.3em;
+}
+
+/* FIRMA DE IMÁGENES */
+
+#miniaturas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8em;
+    margin-bottom: 1.2em;
+}
+
+.miniatura {
+    width: 90px;
+    height: 90px;
+    padding: 0;
+    overflow: hidden;
+    border-radius: 8px;
+    border: 3px solid transparent;
+    background: none;
+}
+
+.miniatura img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.miniatura.activa {
+    border-color: var(--blanco);
+}
+
+.herramientas {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.8em;
+    margin: 1em 0;
+}
+
+.herramientas label {
+    font-family: 'DtmfRegular';
+    letter-spacing: 1px;
+    font-size: 1.2em;
+}
+
+.herramientas input {
+    padding: 0.5em;
+    width: min(100%, 22em);
+    border: 2px solid var(--oscuro);
+    border-radius: 8px;
+}
+
+#estado {
+    margin: 0.8em 0;
+}
+
+#lienzo {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 6px;
+    box-shadow: 6px 8px 14px rgb(50, 50, 50);
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    background-color: #2c3e50;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 0.9em;
+}

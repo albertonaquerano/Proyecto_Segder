@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bad Bunny</title>
+    <link rel="stylesheet" href="css/bad.css">
+    <link rel="icon" type="image/png" href="poncho_icon.png">
+    <link rel="stylesheet" href="css/fuente_dtmf.css">
+    <link rel="stylesheet" href="css/bad_media_queries.css">
+</head>
+<body>
+    <header>
+        <div id="logo-titulo">
+            <img id="poncho" src="poncho.png" alt="">
+            <a href="#" style="text-decoration: none; color: inherit;"><h1 id="tituloppal">BaD buNnY</h1></a>
+        </div>
+    </header>
+    <main>
+        <section id="quien_es">
+            <div id="cont_imagen">
+                <img src="bad_fondo.jpg" id="bad" alt="Bad Bunny">
+            </div>
+
+            <section>
+                <a href="https://es.wikipedia.org/wiki/Bad_Bunny" target="_blank"><h1> Quién es Bad Bunny?</h1></a>
+                <p id="introduccion"><b>Bad Bunny</b>, cuyo nombre real es Benito Antonio Martínez Ocasio, es un cantante,
+                    rapero y compositor puertorriqueño nacido el 10 de marzo de 1994 en Vega Baja,
+                     Puerto Rico. Comenzó su carrera musical subiendo canciones a la plataforma <span style="font-style: italic;">SoundCloud </span>
+                     mientras trabajaba en un supermercado, lo que le permitió ganar seguidores rápidamente
+                      y llamar la atención de productores profesionales. Su estilo mezcla géneros urbanos como
+                      <b>reggaetón</b> y <b>trap latino</b>, incorporando también elementos de rock, pop y otros ritmos
+                      contemporáneos más actuales.</p>
+            </section>
+        </section>
+
+        <div id="pequeno">
+            <div id="cuadro">
+                <img src="cuadro_dtmf.png" id="tiremasfotos" alt="DTMF">
+            </div>
+            <div id="pequeno-img">
+                <img src="pequeno.jpg" id="peq" alt="Bad Bunny de pequeño">
+            </div>
+            <section>
+                <p> Luego nos podemos preguntar de donde proviene ese nombre tan mítico como el de "Bad Bunny", y la respuesta es que
+                     proviene de una foto de su infancia en la que aparece con un <b>disfraz de conejo </b>
+                     y una expresión seria, lo que inspiró en el apodo Bad Bunny (“Conejo malo”). Nació en un ambiente bastante pobre y humilde
+                     , puesto que a pesar de eso, nunca dejó atrás sus sueños. Como le llamaba la atención el mundo artístico de la
+                     música, estudió comunicación audiovisual en la Universidad de Puerto Rico pero no completó la carrera,
+                     enfocándose por completo en la música. <br> <br>A día de hoy, es reconocido mundialmente por sus grandes logros,
+                     en este caso, por la salida de su último álbum de estudio <span>" Debí Tirar Más Fotos "</span> o <span>DTMF</span>,
+                     donde connota una simbología marcada de puertorrico, ritmos latinos, el color azul como estética, y tipo de
+                     fuente desordenada y extraña.
+                </p>
+            </section>
+        </div>
+
+        <!-- CARRUSEL DE VÍDEOS (los entrega el Servidor de Contenidos) -->
+        <section id="videos">
+            <div class="cabecera-seccion"><h2>VíDEoS</h2></div>
+            <p class="descripcion-seccion">
+                A continuación, puedes explorar alguno de los videoclips de su último álbum disponibles usando las flechas del carrusel. Al cambiar de vídeo, el sistema solicita la licencia y descifra el contenido en tiempo real para reproducirlo, así que, se aprecia la paciencia.
+            </p>
+            <div class="panel">
+                <div id="carrusel">
+                    <button class="flecha" id="anterior" aria-label="Vídeo anterior">&#10094;</button>
+                    <video id="video" controls></video>
+                    <button class="flecha" id="siguiente" aria-label="Vídeo siguiente">&#10095;</button>
+                </div>
+                <p id="infoVideo">Cargando vídeos...</p>
+            </div>
+        </section>
+
+        <!-- FIRMA DE IMÁGENES CON MARCO -->
+        <section id="firma">
+            <div class="cabecera-seccion"><h2>FiRMA tUs FoTOs</h2></div>
+            <p class="descripcion-seccion">
+                Llévate un recuerdo!!. Elige una imagen de la galería o sube una foto desde tu dispositivo, escribe tu nombre ( o vuestros nombres ) y fírmala con el marco personalizado, marca visible y firma oculta (LSB). También puedes comprobar la autoría de una imagen ya firmada o descargarla en PNG. Así todos pueden saber que has estado aquí de forma certificada.
+            </p>
+            <div class="panel">
+                <div id="miniaturas"></div>
+                <label for="subirImagen">O sube tu propia imagen:</label>
+                <input type="file" id="subirImagen" accept="image/*">
+                <div class="herramientas">
+                    <label for="nombreFirma">Nombre:</label>
+                    <input type="text" id="nombreFirma" value="David, Juan Jesus y Alberto" placeholder="Introduce tu nombre">
+                    <button id="btnFirmar">Firmar imagen</button>
+                    <button id="btnExtraer">Extraer firma LSB</button>
+                    <button id="btnDescargar">Descargar (.png)</button>
+                </div>
+                <p id="estado">Cargando contenidos...</p>
+                <canvas id="lienzo"></canvas>
+            </div>
+        </section>
+    </main>
+    <footer id="pie_pagina">
+        <p>&copy; 2026 Trabajo final SEGDER</p>
+        <p> <u>Creado por:</u><br><br>
+            David Herranz Herrero, <br>
+            Juan Jesús Perez Caballero, <br>
+            Alberto Lluch Clavel. </p>
+    </footer>
+    <script src="bad.js"></script>
+</body>
+</html>

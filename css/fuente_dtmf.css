@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+
+@font-face {
+    /* nombre para personalizar la fuente */
+    font-family: 'DtmfRegular'; 
+    /* ruta del archivo con url */
+    src: url('../dtmf_fuente.ttf') format('truetype'); 
+    
+    /* adicional--- */
+    font-weight: normal; 
+    font-style: normal; 
+    /* para cargar mas rapido la fuente */
+    font-display: swap; 
+}

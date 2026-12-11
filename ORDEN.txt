@@ -1,0 +1,8 @@
+ORDEN DE EJECUCIóN
+
+python Servidor_licencias.py
+python Servidor_Contenidos.py
+python CDM.py
+python UA.py
+python servidor_web.py
+ENTRAR EN: http://localhost:8000/proyecto_bad.html
