@@ -1,0 +1,13 @@
+ORDEN DE EJECUCIóN
+
+python Servidor_licencias.py
+python Servidor_Contenidos.py
+python CDM.py
+python UA.py
+python servidor_web.py
+ENTRAR EN: https://localhost:8000/proyecto_bad.html
+
+EJECUCIONES ESENCIALES
+    - Para la memoria meter archivo sin cifrar donde en el server de licencias no aparece su key id
+      . En UA aparecerá cifrado: False en el manifiesto
+    - Se sitúa una doble firma por seguridad frente a recortes

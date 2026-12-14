@@ -2,8 +2,10 @@
 __pycache__/
 *.pyc
 claves.enc
-descargado_*.mp4
+descargado_*
 manifiesto_*.json
+*.key
+*.crt
 
 # C extensions
 *.so

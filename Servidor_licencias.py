@@ -1,6 +1,7 @@
-# SERVIDOR DE LICENCIAS - Proyecto SEGDER, Partes I, II y III (puerto 6768)
-# Canal seguro: RSA (pow) para acordar clave de sesion AES, y AES-CTR para la peticion/respuesta
-# Parte II: se verifica la firma digital (RSA con pow) de la peticion de clave
+# SERVIDOR DE LICENCIAS - Proyecto SEGDER, puerto 6768
+
+# Servidor_licencias.py : Servidor de licencias por canal seguro, RSA (pow) para acordar clave de sesion AES, 
+# y AES-CTR para la peticion/respuesta
 
 '''
 Que hace el servidor de licencias?
@@ -64,7 +65,7 @@ else:
         "KID_video_promo.mp4": b'1234567890123456'.hex(),
         "KID_imagen_miniatura.jpg": b'abcdefghijklmnop'.hex()
     }
-    actualizado = True  # Fuerza a crear claves.enc si no existía
+    actualizado = True # Fuerza a crear claves.enc si no existía
 
 '''
 ¿Hay algun archivo en la carpeta de contenidos?
@@ -129,7 +130,7 @@ try:
             peticion = json.loads(descifrado(bytes.fromhex(mensaje["peticion"]), k_sesion))
             key_id = peticion["key_id"]
 
-            # 3. Verificacion de firma digital (RSA con pow) y marca de tiempo
+            # Verificacion de firma digital (RSA con pow) y marca de tiempo
             n_app = int(peticion["n_app"], 16)
             e_app = peticion["e_app"]
             firma = int(peticion["firma"], 16)
@@ -139,7 +140,7 @@ try:
 
             print(f"Peticion para {key_id} | Firma valida: {firma_valida}")
 
-            # 4. Envio de respuesta cifrada con k_sesion
+            # Envio de respuesta cifrada con k_sesion
             if not firma_valida or not peticion_reciente:
                 respuesta = {"ok": False, "error": "Firma no valida o peticion caducada"}
             elif key_id in CLAVES:
